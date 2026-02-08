@@ -13,6 +13,7 @@ class SensorData(BaseModel):
     humidity: float
     ir_fire: bool
     camera_frame_url: Optional[str] = None
+    youtube_video_id: Optional[str] = None
 
 
 # Dummy fire prediction result
@@ -30,7 +31,8 @@ def get_sensor_data():
         "temperature": round(random.uniform(20, 40), 2),
         "humidity": round(random.uniform(30, 80), 2),
         "ir_fire": random.choice([True, False]),
-        "camera_frame_url": "https://placekitten.com/400/300",  # Placeholder image
+        "camera_frame_url": None,
+        "youtube_video_id": "qfHSDPMyWt4",  # Your indoor video
     }
 
 
